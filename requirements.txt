@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+numpy
+faker
+plotly
+google-genai
+pydantic
+python-dotenv
